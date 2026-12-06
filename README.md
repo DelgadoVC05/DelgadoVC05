@@ -40,3 +40,4 @@
 
 - 🌐 Portfolio: [vc-delgado.vercel.app](https://vc-delgado.vercel.app/)
 - 📧 Email: vinceanacita1@gmail.com
+- 💼 LinkedIn: [linkedin.com/in/vcdelgado05](https://www.linkedin.com/in/vcdelgado05)
