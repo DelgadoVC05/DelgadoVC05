@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Vince Carlo Delgado 👋
 
-<!--
-**DelgadoVC05/DelgadoVC05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer building responsive web interfaces and dynamic server-side functionality.
+Open to freelance work and collaboration.
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Frontend:** HTML • CSS • JavaScript • React • Tailwind CSS • Alpine.js
+**Backend:** PHP • Laravel • Livewire • Python • Django
+**Database:** MySQL • PostgreSQL • SQLite
+**Tools:** Git • GitHub
+
+## 🚀 Public Projects
+
+- **[PHP-Crud](http://github.com/DelgadoVC05/PHP-Crud)**: CRUD application built with PHP
+- **[SR-QR-Code-Attendance](https://github.com/DelgadoVC05/SR-QR-Code-Attendance)**: QR-based attendance system
+
+## 🔒 Private & Client Projects
+
+ -**[My-Portfolio](https://vc-delgado.vercel.app/)**: Personal portfolio website (live demo)
+- **PORT: Parolas Operations Report and Tracking (Laravel, Livewire, Alpine, Tailwind):** Business management system covering products, customers, sales, raw materials, packaging, and expenses, with inventory tracking for products and materials and role-based access for four user types (Owner, Production Manager, Packaging Department, Sales Representative).
+
+
+*Source code is private. Happy to walk through any of them on request.*
+## 📫 Contact
+
+- Portfolio: https://vc-delgado.vercel.app/
+- Email: vinceanacita1@gmail.com
