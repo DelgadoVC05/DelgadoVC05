@@ -1,28 +1,37 @@
 # Hi, I'm Vince Carlo Delgado 👋
-
-Web developer building responsive web interfaces and dynamic server-side functionality.
+Web developer building responsive interfaces and dynamic server-side apps.
 Open to freelance work and collaboration.
 
 ## 🛠 Tech Stack
+**Frontend:** HTML · CSS · JavaScript · React · Tailwind · Alpine.js
+**Backend:** PHP · Laravel · Livewire · Python · Django
+**Database:** MySQL · PostgreSQL · SQLite
 
-**Frontend:** HTML • CSS • JavaScript • React • Tailwind CSS • Alpine.js
-**Backend:** PHP • Laravel • Livewire • Python • Django
-**Database:** MySQL • PostgreSQL • SQLite
-**Tools:** Git • GitHub
+## 🚀 Projects
 
-## 🚀 Public Projects
+<details>
+<summary><b>🔒 PORT: Parolas Operations Report and Tracking</b></summary>
 
-- **[PHP-Crud](http://github.com/DelgadoVC05/PHP-Crud)**: CRUD application built with PHP
-- **[SR-QR-Code-Attendance](https://github.com/DelgadoVC05/SR-QR-Code-Attendance)**: QR-based attendance system
+- Manages products, customers, sales, raw materials, packaging, and expenses
+- Inventory tracking for both products and materials
+- Role-based access: Owner, Production Manager, Packaging, Sales Rep
+- **Stack:** Laravel, Livewire, Alpine.js, Tailwind CSS
+</details>
 
-## 🔒 Private & Client Projects
+<details>
+<summary><b>🔒 POS System (offline and online)</b></summary>
 
- -**[My-Portfolio](https://vc-delgado.vercel.app/)**: Personal portfolio website (live demo)
-- **PORT: Parolas Operations Report and Tracking (Laravel, Livewire, Alpine, Tailwind):** Business management system covering products, customers, sales, raw materials, packaging, and expenses, with inventory tracking for products and materials and role-based access for four user types (Owner, Production Manager, Packaging Department, Sales Representative).
+- Sales continue without internet and sync when the connection returns
+- Desktop and mobile versions planned
+- **Stack:** Laravel, React
+</details>
 
+<details>
+<summary><b>🌐 Public repositories</b></summary>
 
-*Source code is private. Happy to walk through any of them on request.*
+- [PHP-Crud](https://github.com/DelgadoVC05/PHP-Crud): CRUD application built with PHP
+- [SR-QR-Code-Attendance](https://github.com/DelgadoVC05/SR-QR-Code-Attendance): QR-based attendance system
+</details>
+
 ## 📫 Contact
-
-- Portfolio: https://vc-delgado.vercel.app/
-- Email: vinceanacita1@gmail.com
+[Portfolio](https://vc-delgado.vercel.app/) · [Email](mailto:vinceanacita1@gmail.com)
