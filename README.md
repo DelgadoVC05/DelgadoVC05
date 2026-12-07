@@ -24,7 +24,7 @@
 | Project | Description | Tech |
 |---|---|---|
 | [PHP-Crud](https://github.com/DelgadoVC05/PHP-Crud) | CRUD application built with PHP | PHP |
-| [SR-QR-Code-Attendance](https://github.com/DelgadoVC05/SR-QR-Code-Attendance) | QR-based attendance system | JavaScript |
+| [SR-QR-Code-Attendance](https://github.com/DelgadoVC05/SR-QR-Code-Attendance) | QR-based attendance system | HTML, CSS, JavaScript, PHP |
 
 ## 🔒 Private & Client Projects
 
